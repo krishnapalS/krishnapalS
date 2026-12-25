@@ -1,43 +1,83 @@
-<!--
-**krishnapalS/krishnapalS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Krishna Pal Deora
 
-Here are some ideas to get you started:
+**Agentic AI Engineer** at [Reliance Intelligence](https://www.linkedin.com/company/reliance-intelligence)  
+Indic voice AI · sovereign STT, TTS, and LLM systems · full-stack AI  
+Mumbai, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-pal-deora-b4542b171)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishnapalS)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/deorakp1)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krishna.pal.deora.sde@gmail.com)
 
-<a href="https://github.com/krishnapalS/logo/blob/master/white_banner.jpg"><img src="https://github.com/krishnapalS/logo/blob/master/white_banner.jpg" width="780" height="200" /></a>
-<!-- Please don't remove this: Grab your social icons from https://github.com/carlsednaoui/gitsocial -->
+I build production systems where solid software engineering meets modern AI: agentic workflows, LLM-powered products, and high-scale distributed backends.
 
+## Currently
 
-<!-- Please don't remove this: Grab your social icons from https://github.com/carlsednaoui/gitsocial -->
-<a href="https://www.linkedin.com/in/krishna-pal-deora-b4542b171/"><img src="https://github.com/ashutosh1919/ashutosh1919/blob/master/logos/linkedin.png" width="40" /></a>
-<a href="http://www.github.com/krishnapalS"><img src="https://github.com/ashutosh1919/ashutosh1919/blob/master/logos/github-logo.png" width="40" /></a>
-<a href="https://www.facebook.com/krishnapal.deora.31/"><img src="https://github.com/ashutosh1919/ashutosh1919/blob/master/logos/facebook.png" width="40" /></a>
-<a href="mailto:kpsd4050@gmail.com"><img src="https://github.com/krishnapalS/logo/blob/master/gmail.png" width="40" /></a>
-<a href="https://twitter.com/deorakp1"><img src="https://github.com/ashutosh1919/ashutosh1919/blob/master/logos/twitter.png" width="40" /></a>
-<a href="https://www.instagram.com/kpdeora.silwani/"><img src="https://github.com/ashutosh1919/ashutosh1919/blob/master/logos/instagram.png" width="40" /></a>
+At Reliance Intelligence I am building **JioMemo**, an enterprise AI meeting companion that runs on-prem on Jio AI Foundry speech and language models. It was showcased at India Mobile Congress 2026.
 
-# Hi there 👋
+- Live transcription in English, Hindi, Hinglish, and 12+ Indic languages, including mid-sentence code-switching
+- Searchable meeting memory with answers cited to meeting, speaker, and timestamp
+- Real-time action items, private Q&A during the call, and an MCP server so other agents can use that memory
+- Deploys on the customer's own infrastructure, with transcripts and recordings kept inside the enterprise boundary
 
-##### -> I'm from Sirohi,Rajasthan,India.
-##### -> Pursuing Integrated M.Tech. in Mathematics & Computing (2018-2023) at IIT(ISM) Dhanbad.
-##### -> Skilled at Python, C, C++,Competitive Coding and Stock market Trading.
-##### -> Impeccable knowledge for initiating applications with Algorithms, Data structures, Binary tree, Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing,Convolutional Neural Networks, Recurrent Neural Networks, and Computer Vision.
-##### -> An active sports person with leadership & public speaking skills. 
-##### -> Love to take part in machine learning competitions at Kaggle. 
-##### -> Want to enhance my educational and professional skills by working in a positive environment. 
-##### -> Learn and implement new skill and technologies for the betterment of the organization and to utilize my strong sense of dedication, motivation and responsibility.
+## Experience
 
-<img src="https://github.com/ashutosh1919/ashutosh1919/blob/master/linkedin_banner.png" />
+| Role | Organization | When |
+| --- | --- | --- |
+| Agentic AI Engineer | Reliance Intelligence | Jul 2026 – present |
+| Software Development Engineer III | Jio Platforms | Dec 2025 – Jun 2026 |
+| Software Development Engineer II | Jio Platforms | Sep 2024 – Dec 2025 |
+| Software Development Engineer I | Jio Platforms | Aug 2023 – Aug 2024 |
+| Software Engineering Intern | Microsoft, Azure Cloud + AI | May 2022 – Jul 2022 |
 
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=krishnapalS&show_icons=true&hide="issues"&theme=merko)](https://github.com/anuraghazra/github-readme-stats)
+Before Reliance Intelligence, I led backend and AI work on **JioSign**, Jio's digital signing and identity platform, and earlier built **JioVCIP** for video-based customer onboarding. At Microsoft I worked on disaster-recovery active-active infrastructure for Azure Data Lake.
 
+Earlier research and ML roles include CogAi, InMed.AI, and a computer-vision internship at IIIT Allahabad on COVID-19 detection from chest X-rays.
 
+## What I work on
+
+- **Indic voice AI** — sovereign STT, TTS, and LLM stacks, with language-aware model routing
+- **Agentic systems** — LangGraph, MCP, tool calling, multi-agent orchestration, and context engineering
+- **RAG** — retrieval, re-ranking, evaluation, and grounding for production LLM apps
+- **AI-native products** — Java and Spring Boot, Python, and React or Angular, with LLMs as first-class components
+- **Distributed backends** — APIs, data modeling, caching, queues, and performance tuning
+
+## Tech
+
+**Languages:** Java, Python, TypeScript, JavaScript, C, C++, CUDA  
+**AI / ML:** LLMs, RAG, STT/TTS, LangGraph, LangChain, MCP, PyTorch, Hugging Face, NLP, computer vision  
+**Backend:** Spring Boot, REST, microservices, SQL, NoSQL, Kafka, Redis  
+**Frontend:** React, Angular, TypeScript  
+**Cloud:** Azure, Azure DevOps, Databricks, Docker, Playwright, Git
+
+## Selected GitHub work
+
+**Recent**
+
+- [multimodal-integrity-engine](https://github.com/krishnapalS/multimodal-integrity-engine) — multimodal submission integrity and plagiarism detection across PDF, DOCX, and MP4
+- [flink-migration-workbench](https://github.com/krishnapalS/flink-migration-workbench) — compiler-style design for migrating ETL jobs to Apache Flink
+- [machine-coding-starter](https://github.com/krishnapalS/machine-coding-starter) — runnable Spring Boot base for live machine-coding rounds
+
+**Earlier projects**
+
+- [pathology-images-analysis-using-CNN](https://github.com/krishnapalS/pathology-images-analysis-using-CNN) — lung-cancer pathology image analysis for tumor shape and boundary features
+- [Human-Pose-Estimation-using-ShelfNet](https://github.com/krishnapalS/Human-Pose-Estimation-using-ShelfNet) — ShelfNet for human pose estimation, 74.6 mAP and 127 FPS on MS COCO keypoints
+- [Automatic Detection of COVID-19 using Chest X-rays](https://github.com/krishnapalS/Automatic-Detection-of-Coronavirus-Disease-COVID-19-Using-Chest-X-ray-Images-and-Deep-CNNs) — transfer learning with VGG16, ResNet50, InceptionV3, and Xception
+- [Movie-Recommender-System](https://github.com/krishnapalS/Movie-Recommender-System) — collaborative filtering with matrix factorization
+
+## Education
+
+**Integrated M.Tech, Mathematics and Computing**  
+Indian Institute of Technology (ISM), Dhanbad · 2018–2023
+
+## Notes
+
+- Google Hash Code 2021, India rank 777
+- Reply Code Challenge 2021, global rank 477
+- Hacktoberfest 2020
+- GitHub Arctic Code Vault Contributor
+- IIT JEE Advanced 2018, AIR 4050
+
+From Sirohi, Rajasthan. Based in Mumbai.
+
+Connect on [LinkedIn](https://www.linkedin.com/in/krishna-pal-deora-b4542b171) or write to [krishna.pal.deora.sde@gmail.com](mailto:krishna.pal.deora.sde@gmail.com).
