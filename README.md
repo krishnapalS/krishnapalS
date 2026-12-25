@@ -25,83 +25,77 @@ I build production systems where software engineering meets modern AI: agentic w
 
 ## Projects from experience
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>JioMemo</h3>
-      <p><b>Reliance Intelligence · current</b></p>
-      <p>Enterprise AI meeting companion, showcased at India Mobile Congress 2026. It joins Teams, Zoom, and Google Meet, transcribes English, Hindi, Hinglish, and 12+ Indic languages, and keeps a searchable meeting memory with cited answers.</p>
-      <p>Runs on-prem on Jio AI Foundry speech and language models. Includes action items, private Q&amp;A, Quick Capture, and an MCP server for other agents.</p>
-      <p><code>Python</code> <code>TypeScript</code> <code>MCP</code> <code>STT</code> <code>LLM</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Indic Voice Stack</h3>
-      <p><b>Reliance Intelligence · current</b></p>
-      <p>Sovereign speech and language stack for Indian languages. Live transcription covers English, Hindi, Hinglish, and 12+ Indic languages, with language-aware model routing when speakers switch languages mid-sentence.</p>
-      <p>Built for real acoustic conditions, including background noise, and shown with the Voice Stack work at IMC 2026.</p>
-      <p><code>STT</code> <code>TTS</code> <code>LLM</code> <code>Indic languages</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>JioSign</h3>
-      <p><b>Jio Platforms · SDE I to SDE III</b></p>
-      <p>Digital signing and identity platform. I worked across the Java and Spring Boot backend and the React and Angular frontend, then owned design and reliability for core signing services.</p>
-      <p>Later work added AI-assisted features: LLM document understanding, RAG-based help, and agentic workflows.</p>
-      <p><code>Java</code> <code>Spring Boot</code> <code>React</code> <code>Kafka</code> <code>Redis</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>JioVCIP</h3>
-      <p><b>Jio Platforms · SDE I</b></p>
-      <p>Video-based customer identification for financial onboarding. I built the Angular and TypeScript flows and the Java APIs behind partner integrations for FinTech institutions.</p>
-      <p><code>Angular</code> <code>TypeScript</code> <code>Java</code> <code>OAuth2</code> <code>MySQL</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Azure Data Lake recovery</h3>
-      <p><b>Microsoft · Software Engineering Intern</b></p>
-      <p>Disaster-recovery active-active setup for the Azure Data Lake production environment. I built the secondary region, parallel job execution, and a validation harness across critical pipelines.</p>
-      <p><code>Azure</code> <code>Databricks</code> <code>Spark</code> <code>SQL</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Microsoft Teams prototype</h3>
-      <p><b>Microsoft Engage · 2021</b></p>
-      <p>End-to-end Teams-style prototype with authentication, chat, video calls, and team workspaces. Real-time messaging used WebRTC and WebSockets.</p>
-      <p><code>React</code> <code>Node.js</code> <code>WebRTC</code> <code>MongoDB</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>COVID-19 detection from chest X-rays</h3>
-      <p><b>IIIT Allahabad · research intern</b></p>
-      <p>Compared VGG16, ResNet50, InceptionV3, and Xception for COVID-19 detection on chest X-ray and CT images, with training, evaluation, and confusion-matrix pipelines.</p>
-      <p><code>TensorFlow</code> <code>Keras</code> <code>Transfer learning</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Medical imaging models</h3>
-      <p><b>InMed.AI · computer vision researcher</b></p>
-      <p>Detection, segmentation, and classification models on clinical X-ray and CT imagery, using ResNet, U-Net, and EfficientNet, with preprocessing and augmentation pipelines.</p>
-      <p><code>PyTorch</code> <code>U-Net</code> <code>OpenCV</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>NLP and vision systems</h3>
-      <p><b>CogAi · ML engineer intern</b></p>
-      <p>Production-oriented NLP and computer-vision pipelines: ingestion, preprocessing, training, evaluation, and deployment, including CNN and transformer benchmarks.</p>
-      <p><code>PyTorch</code> <code>TensorFlow</code> <code>NLP</code> <code>CV</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Client analytics models</h3>
-      <p><b>Data-stats · ML developer</b></p>
-      <p>Classification, regression, and time-series models for client analytics, with feature pipelines, evaluation, and dashboards for business stakeholders.</p>
-      <p><code>XGBoost</code> <code>LSTM</code> <code>Pandas</code> <code>SQL</code></p>
-    </td>
-  </tr>
-</table>
+### JioMemo
+**Reliance Intelligence · current**
 
-Also at **DePronto Infotech**, I built Java Spring Boot microservices and a React single-page application, with unit and integration tests.
+Enterprise AI meeting companion, showcased at India Mobile Congress 2026. It joins Teams, Zoom, and Google Meet, transcribes English, Hindi, Hinglish, and 12+ Indic languages, and keeps a searchable meeting memory with cited answers. It runs on-prem on Jio AI Foundry speech and language models, with action items, private Q&A, Quick Capture, and an MCP server for other agents.
+
+`Python` `TypeScript` `MCP` `STT` `LLM`
+
+### Indic Voice Stack
+**Reliance Intelligence · current**
+
+Sovereign speech and language stack for Indian languages. Live transcription covers English, Hindi, Hinglish, and 12+ Indic languages, with language-aware model routing when speakers switch languages mid-sentence. Built for noisy real-world audio, and shown with the Voice Stack work at IMC 2026.
+
+`STT` `TTS` `LLM` `Indic languages`
+
+### JioSign
+**Jio Platforms · SDE I to SDE III**
+
+Digital signing and identity platform. I worked across the Java and Spring Boot backend and the React and Angular frontend, then owned design and reliability for core signing services. Later work added AI-assisted features: LLM document understanding, RAG-based help, and agentic workflows.
+
+`Java` `Spring Boot` `React` `Kafka` `Redis`
+
+### JioVCIP
+**Jio Platforms · SDE I**
+
+Video-based customer identification for financial onboarding. I built the Angular and TypeScript flows and the Java APIs behind partner integrations for FinTech institutions.
+
+`Angular` `TypeScript` `Java` `OAuth2` `MySQL`
+
+### Azure Data Lake recovery
+**Microsoft · Software Engineering Intern**
+
+Disaster-recovery active-active setup for the Azure Data Lake production environment. I built the secondary region, parallel job execution, and a validation harness across critical pipelines.
+
+`Azure` `Databricks` `Spark` `SQL`
+
+### Microsoft Teams prototype
+**Microsoft Engage · 2021**
+
+End-to-end Teams-style prototype with authentication, chat, video calls, and team workspaces. Real-time messaging used WebRTC and WebSockets.
+
+`React` `Node.js` `WebRTC` `MongoDB`
+
+### COVID-19 detection from chest X-rays
+**IIIT Allahabad · research intern**
+
+Compared VGG16, ResNet50, InceptionV3, and Xception for COVID-19 detection on chest X-ray and CT images, with training, evaluation, and confusion-matrix pipelines.
+
+`TensorFlow` `Keras` `Transfer learning`
+
+### Medical imaging models
+**InMed.AI · computer vision researcher**
+
+Detection, segmentation, and classification models on clinical X-ray and CT imagery, using ResNet, U-Net, and EfficientNet, with preprocessing and augmentation pipelines.
+
+`PyTorch` `U-Net` `OpenCV`
+
+### NLP and vision systems
+**CogAi · ML engineer intern**
+
+Production-oriented NLP and computer-vision pipelines: ingestion, preprocessing, training, evaluation, and deployment, including CNN and transformer benchmarks.
+
+`PyTorch` `TensorFlow` `NLP` `CV`
+
+### Client analytics models
+**Data-stats · ML developer**
+
+Classification, regression, and time-series models for client analytics, with feature pipelines, evaluation, and dashboards for business stakeholders.
+
+`XGBoost` `LSTM` `Pandas` `SQL`
+
+At **DePronto Infotech**, I built Java Spring Boot microservices and a React single-page application, with unit and integration tests.
 
 ---
 
